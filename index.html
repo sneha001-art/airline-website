@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyBound Airlines — Book Flights, Manage Trips &amp; Explore the World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="container header-inner">
+    <div class="header-top">
+      <a href="#top" class="logo" aria-label="Airline home">
+        <img src="assets/icons/logo.svg" alt="Airline logo">
+      </a>
+      <div class="header-top-right">
+        <span class="lang">GB</span>
+        <a href="#login" class="login-link">LOGIN</a>
+        <img class="icon-globe" src="assets/icons/icon-globe.svg" alt="Language and region">
+        <button class="profile-badge" aria-label="Profile menu">
+          <img class="icon-menu-vector" src="assets/icons/icon-menu-vector.svg" alt="">
+          <img class="icon-profile" src="assets/icons/icon-profile.svg" alt="">
+        </button>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="#search" class="nav-link nav-link--active">BOOK</a>
+      <a href="#manage" class="nav-link">MANAGE</a>
+      <a href="#help" class="nav-link">HELP</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ SEARCH / HERO WIDGET ============ -->
+  <section class="search-section" id="search">
+    <div class="container search-container">
+      <div class="search-widget">
+        <img class="search-bg" src="assets/images/search-bg.png" alt="Airplane wing above the clouds">
+        <form class="search-fields" id="searchForm">
+          <label class="search-field">
+            <span class="search-field-label">DEPARTURE AIRPORT</span>
+            <input type="text" name="departure" placeholder="City or airport" autocomplete="off">
+          </label>
+          <label class="search-field">
+            <span class="search-field-label">ARRIVAL AIRPORT</span>
+            <input type="text" name="arrival" placeholder="City or airport" autocomplete="off">
+          </label>
+          <button type="submit" class="btn-continue">Continue</button>
+        </form>
+      </div>
+      <button class="feedback-tab" aria-label="Send feedback">
+        <span>FEEDBACK</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ COVID INFO BANNER ============ -->
+  <section class="covid-banner">
+    <div class="container">
+      <a href="#help" class="covid-link">COVID RELATED INFORMATION TO BE LINKED HERE.</a>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED STAYS (horizontal scroll cards) ============ -->
+  <section class="deals-section" aria-label="Featured stays">
+    <div class="deals-track">
+      <article class="deal-card">
+        <img src="assets/images/card-besshosasa-167cee.png" alt="Bessho SASA">
+        <div class="deal-data">
+          <div class="deal-title-row">
+            <h4>Bessho SASA</h4>
+            <span class="deal-price">$529</span>
+          </div>
+          <p>Japanese ryokan with private onsen bath</p>
+        </div>
+      </article>
+      <article class="deal-card">
+        <img src="assets/images/card-ryokan.png" alt="Ryokan Japan">
+        <div class="deal-data">
+          <div class="deal-title-row">
+            <h4>Ryokan Japan</h4>
+            <span class="deal-price">$439</span>
+          </div>
+          <p>Enjoy views of the garden from your room</p>
+        </div>
+      </article>
+      <article class="deal-card">
+        <img src="assets/images/card-9hours.png" alt="9 Hours Shinjuku">
+        <div class="deal-data">
+          <div class="deal-title-row">
+            <h4>9 Hours Shinjuku</h4>
+            <span class="deal-price">$59</span>
+          </div>
+          <p>A convenient capsule hotel at Shinjuku station</p>
+        </div>
+      </article>
+      <article class="deal-card">
+        <img src="assets/images/card-hoteltheflag.png" alt="HOTEL THE FLAG, Osaka">
+        <div class="deal-data">
+          <div class="deal-title-row">
+            <h4><strong>HOTEL THE FLAG</strong> <span class="muted">大阪市</span></h4>
+            <span class="deal-price">$139</span>
+          </div>
+          <p>Modern hotel in the heart of Osaka</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ DESTINATIONS MOSAIC (horizontal scroll) ============ -->
+  <section class="mosaic-section" aria-label="Popular destinations">
+    <div class="mosaic-track">
+      <div class="mosaic-col">
+        <img src="assets/images/img-shanghai.png" alt="The Bund, Shanghai">
+        <div class="mosaic-data">
+          <div class="deal-title-row">
+            <h4>The Bund, <span class="accent">Shanghai</span></h4>
+            <span class="deal-price">$598</span>
+          </div>
+          <p>China&rsquo;s most international city</p>
+        </div>
+      </div>
+      <div class="mosaic-col mosaic-col--overlay">
+        <img src="assets/images/img-sydney.png" alt="Sydney Opera House, Sydney">
+        <div class="mosaic-data">
+          <div class="deal-title-row">
+            <h4>Sydney Opera House, <span class="accent">Sydney</span></h4>
+            <span class="deal-price">$981</span>
+          </div>
+          <p>Take a stroll along the famous harbor</p>
+        </div>
+      </div>
+      <div class="mosaic-col">
+        <img src="assets/images/img-seoul.png" alt="Seoul, South Korea">
+        <div class="mosaic-data">
+          <div class="deal-title-row">
+            <h4>Seoul, <span class="accent">South Korea</span></h4>
+            <span class="deal-price">$589</span>
+          </div>
+          <p>This modern city is a traveler&rsquo;s dream</p>
+        </div>
+      </div>
+      <div class="mosaic-col mosaic-col--overlay mosaic-col--card">
+        <img src="assets/images/img-kyoto.png" alt="K&#333;daiji Temple, Kyoto">
+        <div class="mosaic-data">
+          <div class="deal-title-row">
+            <h4>K&#333;daiji Temple, <span class="accent">Kyoto</span></h4>
+            <span class="deal-price">$633</span>
+          </div>
+          <p>Step back in time in the Gion district</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <p class="footer-text">Connect with us through social media</p>
+      <div class="social-icons">
+        <a href="#" aria-label="YouTube"><img src="assets/icons/icon-youtube.svg" alt=""></a>
+        <a href="#" aria-label="WhatsApp"><img src="assets/icons/icon-whatsapp.svg" alt=""></a>
+        <a href="#" aria-label="Twitter"><img src="assets/icons/icon-twitter.svg" alt=""></a>
+        <a href="#" aria-label="Instagram"><img src="assets/icons/icon-instagram.svg" alt=""></a>
+        <a href="#" aria-label="Facebook"><img src="assets/icons/icon-facebook.svg" alt=""></a>
+      </div>
+    </div>
+    <div class="footer-col footer-col--right">
+      <p class="footer-text">Download in appstore &amp; playstore</p>
+      <div class="store-icons">
+        <a href="#" aria-label="Google Play"><img src="assets/icons/icon-playstore.svg" alt=""></a>
+        <a href="#" aria-label="App Store"><img src="assets/icons/icon-appstore.svg" alt=""></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
